@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Profile Finder</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="main">
+            <h1><i class="fab fa-github"></i> GitHub profile Finder</h1>
+        </div>
+    </header>
+
+    <div class="main">
+        <div class="search-box">
+            <i class="fas fa-search"></i>
+            <input type="text" id="search-input" placeholder="Search GitHub username..." autocomplete="off">
+            <button id="search-btn">Search</button>
+        </div>
+
+        <div id="profile-card" class="card hidden">
+            <div class="top-info">
+                <img id="avatar" src="" alt="User Avatar" class="avatar">
+                <div class="user-details">
+                    <h2 id="name">Name</h2>
+                    <a id="username" href="#" target="_blank">@username</a>
+                    <p id="joined-date">Joined date</p>
+                </div>
+            </div>
+
+            <p id="bio" class="bio-text">Bio description goes here.</p>
+
+            <div class="stats">
+                <div class="box">
+                    <span class="box-title">Followers</span>
+                    <span id="followers" class="box-value">0</span>
+                </div>
+                <div class="box">
+                    <span class="box-title">Following</span>
+                    <span id="following" class="box-value">0</span>
+                </div>
+                <div class="box">
+                    <span class="box-title">Repositories</span>
+                    <span id="repos" class="box-value">0</span>
+                </div>
+                <div class="box">
+                    <span class="box-title">Gists</span>
+                    <span id="gists" class="box-value">0</span>
+                </div>
+            </div>
+
+            <div class="links">
+                <div class="link">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span id="location">Not Mentioned</span>
+                </div>
+                <div class="link">
+                    <i class="fas fa-building"></i>
+                    <span id="company">Not Mentioned </span>
+                </div>
+                <div class="link">
+                    <i class="fas fa-link"></i>
+                    <a id="website" href="#" target="_blank">Not Mentioned</a>
+                </div>
+            </div>
+
+            <a id="visit-btn" href="#" target="_blank" class="btn">Visit GitHub</a>
+        </div>
+
+        <div id="error-message" class="error hidden"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
